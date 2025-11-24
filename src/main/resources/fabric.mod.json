@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "oneblockadventure",
+	"version": "${version}",
+	"name": "OneBlock Adventure",
+	"description": "Welcome to the ultimate Minecraft OneBlock Adventure!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/oneblockadventure/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.matt.oneblockadventure.OneBlockAdventure"
+		],
+		"fabric-datagen": [
+			"com.matt.oneblockadventure.OneBlockAdventureDataGenerator"
+		],
+      "client": [
+        "com.matt.oneblockadventure.OneBlockAdventureClient"
+      ]
+	},
+	"mixins": [
+		"oneblockadventure.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.1",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
